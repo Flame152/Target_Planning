@@ -1,0 +1,15 @@
+<svg width="229" height="228" viewBox="0 0 229 228" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g clip-path="url(#clip0_13182_990)">
+<rect x="0.520142" width="227.52" height="227.52" rx="53.4328" fill="url(#paint0_linear_13182_990)"/>
+<path d="M96.2263 94.9719H120.898V150.864H133.539V160.307H96.2263V150.864H108.867V104.414H96.2263V94.9719ZM113.283 62.533C116.126 62.533 118.411 63.396 120.137 65.122C121.863 66.848 122.726 69.1324 122.726 71.9753C122.726 74.8181 121.863 77.1026 120.137 78.8286C118.411 80.5546 116.126 81.4176 113.283 81.4176C110.441 81.4176 108.156 80.5546 106.43 78.8286C104.806 77.1026 103.993 74.8181 103.993 71.9753C103.993 69.1324 104.806 66.848 106.43 65.122C108.156 63.396 110.441 62.533 113.283 62.533Z" fill="white"/>
+</g>
+<defs>
+<linearGradient id="paint0_linear_13182_990" x1="0.520142" y1="113.76" x2="228.04" y2="113.76" gradientUnits="userSpaceOnUse">
+<stop stop-color="#4AD4F5"/>
+<stop offset="1" stop-color="#0489B6"/>
+</linearGradient>
+<clipPath id="clip0_13182_990">
+<rect width="227.52" height="227.52" fill="white" transform="translate(0.520142)"/>
+</clipPath>
+</defs>
+</svg>
